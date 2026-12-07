@@ -143,7 +143,7 @@ Netflix_Clustering_Project/
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/adityatambe3226-cloud/Netflix-Movies-TV-Shows-Clustering
 ```
 
 ### 2. Navigate to the Project Directory
