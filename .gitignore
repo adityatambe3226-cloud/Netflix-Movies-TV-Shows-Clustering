@@ -1,0 +1,45 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Log files
+*.log
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.swp
+
+# Environment and secret files
+.env
+.env.*
+
+# Temporary notebook exports
+*.html
+
+# Temporary model and checkpoint files
+*.joblib
+*.h5
+*.ckpt
+
+# Dataset files - keep locally, do not upload
+data/raw/*.csv
+data/processed/*.csv

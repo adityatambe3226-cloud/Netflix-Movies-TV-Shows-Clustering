@@ -1,0 +1,4 @@
+Algorithm,Silhouette_Score,Davies_Bouldin_Score,Calinski_Harabasz_Score,Noise_Points
+KMeans,0.1394,2.501,72.4941,0
+Agglomerative,0.1403,2.9089,48.0527,0
+DBSCAN,0.0038,1.8894,4.2538,103

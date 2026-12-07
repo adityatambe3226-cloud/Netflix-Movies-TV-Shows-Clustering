@@ -1,0 +1,2 @@
+Selected_Algorithm,Number_of_Clusters,Random_State,N_Init,Max_Iterations,Silhouette_Score,Davies_Bouldin_Score,Calinski_Harabasz_Score,Cluster_0_Size,Cluster_1_Size,Evaluation_Sample_Size,Average_Stability_ARI
+KMeans,2,42,5,100,0.13938154,2.5009634711378075,72.49410874435259,301,199,500,0.9667

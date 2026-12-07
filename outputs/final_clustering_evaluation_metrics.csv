@@ -1,0 +1,11 @@
+Metric,Value
+Algorithm,MiniBatchKMeans
+Number_of_Clusters,2
+Total_Records,7787
+Total_Features,371
+Sample_Size_for_Evaluation,1000
+Silhouette_Score,0.1202
+Davies_Bouldin_Score,2.5704
+Calinski_Harabasz_Score,136.2037
+Inertia,39712.9975799794
+Iterations,19
